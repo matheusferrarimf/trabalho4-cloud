@@ -118,5 +118,5 @@ Etapas configuradas:
 
 ## Observacao sobre apoio de IA
 
-Este projeto foi criado com apoio do Codex/ChatGPT a partir do pedido: "tenho esse trabalho para fazer, preciso apenas da parte pratica para meu tema de Sistema de Gestao para um Pequeno Coworking". No relatorio final, registre esse apoio e explique tecnicamente os arquivos gerados, principalmente `api/app.py`, `api/tests/test_api.py` e `.github/workflows/ci.yml`.
+Este projeto foi criado com apoio do Codex/ChatGPT a partir do pedido: "Dentro desse pdf tem especificações para o trabalho 4 da minha matéria de cloud computing. Preciso apenas de ajuda na parte de front para meu tema de Sistema de Gestao para um Pequeno Coworking, conforme a estrutura que ja possuo nessa pasta. Me ajude a montar um readme para o github."
 
