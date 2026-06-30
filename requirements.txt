@@ -1,0 +1,3 @@
+# A API usa apenas a biblioteca padrao do Python.
+# O arquivo existe para documentar que nao ha dependencias externas.
+
