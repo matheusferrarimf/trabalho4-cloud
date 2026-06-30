@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  tests:
+    name: Validar API
+    runs-on: ubuntu-latest
+
+    steps:
+      # Baixa o codigo do repositorio para o ambiente do GitHub Actions.
+      - name: Checkout do codigo
+        uses: actions/checkout@v4
+
+      # Configura a versao do Python usada no pipeline.
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Instala as dependencias declaradas do projeto.
+      # Neste trabalho nao ha bibliotecas externas, mas a etapa existe para
+      # manter o fluxo padrao de projetos reais.
+      - name: Instalar dependencias
+        run: python -m pip install -r requirements.txt
+
+      # Etapa adicional alem dos testes: valida se os arquivos Python compilam.
+      - name: Verificar sintaxe do codigo
+        run: python -m compileall api
+
+      # Executa os testes unitarios da API.
+      - name: Executar testes unitarios
+        run: python -m unittest discover -s api/tests -p "test_*.py"
+
